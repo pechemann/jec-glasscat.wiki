@@ -1,4 +1,4 @@
-**GlassCat Application Server Documentation**
+*GlassCat Application Server Documentation*
 
 GlassCat is a JavaScript Application Server:
 * built over NodeJS
